@@ -15,10 +15,10 @@ print("Total Marks:", total)
 print("Percentage:", percentage, "%")
 
 if percentage >= 80:
-    print("Grade: A")
+    print("Pass")
 elif percentage >= 60:
-    print("Grade: B")
+    print("Improve")
 elif percentage >= 40:
-    print("Grade: C")
+    print("try")
 else:
-    print("Grade: Fail")
+    print("fail")
