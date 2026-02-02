@@ -19,6 +19,6 @@ if percentage >= 80:
 elif percentage >= 60:
     print("Grade: B")
 elif percentage >= 40:
-    print("Grade: C")
+    print("Grade: D")
 else:
     print("Grade: Fail")
